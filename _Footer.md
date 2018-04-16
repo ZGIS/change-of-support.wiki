@@ -1,1 +1,1 @@
-[[Home]] *|* [[Description of Support]] *|*
+[[Home]] *|* [[Description of Support]] *|* [[Lecture Notes]]
