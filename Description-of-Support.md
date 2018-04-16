@@ -13,14 +13,14 @@ Polygons with mandatory columns: ID and time stamp
 ### Parameters
 
 ```
-
+[optional]: Function which determines the predecessor
 ```
 
-Reference time stamp is always the first one, change is determined according to the sorting of the polygons.
+Reference time stamp is always the first layer, change is determined according to the sorting of the polygons, default sorting is time stamp ascending.
 
-If predecessors are not defined, generate them, else use the values provided in the input
+If predecessors are not defined, generate them, else use the values provided in the input. Default method to determine predecessor is spatial overlap.
 
-If Use data values or thematic attributes are set, they will be considered in the step for creating links (e.g. use only polygons with class "water" to generate links)
+If data values or thematic attributes are set, they will be considered in the step for creating links (e.g. use only polygons with class "water" to generate links)
 
 
 
