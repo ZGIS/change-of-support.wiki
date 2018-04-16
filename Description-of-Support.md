@@ -79,7 +79,11 @@ If column predecessors are not populated in the input, it will be added.
 | 3 | geom | t_2 | 1 | 666 | "Forest" | Split |  |
 | 4 | geom | t_3 | 2,3 | 1234 | "Water" | Merge |  |
 
+## Visualisation
 
+Example visualisation (from Guttler, Fabio; Ienco, Dino; Nin, Jordi; Teisseire, Maguelonne; Poncelet, Pascal (2017): A graph-based approach to detect spatiotemporal dynamics in satellite image time series. In ISPRS Journal of Photogrammetry and Remote Sensing 130, pp. 92–107. DOI: 10.1016/j.isprsjprs.2017.05.013).
+
+![Example Visualisation](https://raw.githubusercontent.com/wiki/ZGIS/change-of-support/img/Example-Visualisation.JPG)
 
 
 
