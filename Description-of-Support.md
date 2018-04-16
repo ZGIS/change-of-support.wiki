@@ -7,7 +7,13 @@
 ### Data
 
 ```
-Polygons with mandatory columns: ID and time stamp
+Set of polygons having the attributes
+[mandatory]: ID
+[mandatory]: geometry
+[mandatory]: time stamp
+[optional]: predecessors
+[optional]: data value
+[optional]: thematic attribute
 ```
 
 ### Parameters
